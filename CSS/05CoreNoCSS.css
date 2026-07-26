@@ -1,0 +1,82 @@
+
+                            /* CORES NO CSS*/
+
+/* As cores aqui, no caso das telas luminosas de celulares, tablet's, notebook's
+são em RGB e HEXADECIMAL:
+
+1 - RGB
+
+RED (vermelho)
+GREEN (verde)
+BLUE  (azul)
+
+Dentro da Tag "BACKGROUND" nem sempre as cores são precisas, ou seja, há numerações 
+e letras que correspondem a uma cor específica.
+
+A intensidade de cada uma dessas três cores vai de 0 a 255.
+
+Exemplo: background: rgb (255,0,0) máxima de R (vermelho) fica vermelhão, porque 
+na ordem, a primeira cor é RED, (vermelho), nada de G (verde), e nada de B (azul). 
+
+Veja:*/
+
+h1 {background: rgb(255,0,0)}
+h2 {background: rgb(0,255,0)}
+h3 {background-color: rgb(0,0,255); color rgb(255,255,255)}
+h4 {background-color: rgb(120,15,120); color: rgb(255,255,0) }
+
+/*Aqui no VS Code, recomenda-se baixar a extensão "COLOR HIGHLIGHT".
+
+
+2 - HEXADECIMAL:
+
+DECIMAL(10) =>0,1,2,3,4,5,6,7,8,9
+HEXADECIMAL(16) =>0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F
+
+Diferente do RGB que precisa de 3 dígitos por cor, no HEXADECIMAL
+vamos usar o hashtag (#), e serão necessários 2 dígitos por cor.
+No nossos exemplos utilizaremos
+FF e 00.
+
+Exemplo:
+Tudo de vermelho: #FF0000
+Tudo de verde:    #00FF00
+Tudo de azul:     #0000FF
+Tudo de preto:    #000000
+Tudo de branco:   #FFFFFF
+Tudo em amarelo:  #FFFF00 (essa eu pequisei no Chat GPT)
+
+Veja:*/
+
+p2 {background-color: #FF0000; color: white}
+p3 {background: #00FF00;}
+p4 {background-color: #0000FF; color:yellow}
+p5 {background: #FFFF00;}
+p6 {background-color: #000000; color:#FFFFFF}
+
+
+
+/*Mas há site que ajudam a optar por milhares de paletas de cor:
+- W3Schools;
+- Adobe Color;
+- Coolors;
+- Chrome web store ( lá você pode instalar no teu notebook e pesquise
+na extensão por "ColorZilla". Que você vai passando o mouse em alguma
+cor que vai dizer em hexadecimal a cor exata, copia e cola no código
+o background.
+  
+  Há também uma terceira forma de por a cor que é simplesmente 
+digitando a cor em inglês de frente a Tag ou Parâmetro que 
+representa cor como background-color, ou color, por exemplo.
+
+  Vai haver situações em que você terá que fazer a CONVERSÃO DE CORES,
+para isso vá no Google e preocure por CONVERSOR DE CORES. Entre nesse 
+site, e você saberá como será a cor em Hexadecimal ou em RGB.
+  O background pode estar em RGBA, por que essa "A" significa
+"OPACITY", ou seja, a opacidade da cor. Portanto, além 
+dos três valores em RGB, terá o quarto valor "A".
+  A principio aqui no CSS , o código poderá estar com as cores
+  do rgba fora do padrão, mas funciona.
+*/                            
+
+

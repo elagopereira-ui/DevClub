@@ -1,0 +1,40 @@
+
+                          /*POSITION PT3*/
+
+/*  Position RELATIVE: Posição relativa a posição inicial dele;
+
+  Position ABSOLUTE: Posição absoluta(fixa) a algum elemento ou página.
+*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    height:200vh;
+    width:200vw;
+}
+
+.div-grande{
+    height:350px;
+    width:350px;
+    background: #0000FF;
+    position: relative;
+    top: 100px;
+}
+    
+.div-pequena{
+    height:150px;
+    width:150px;
+    background: #00CED1;
+    position: relative;
+    top:30px;
+}
+
+.div-zepequeno{
+    height:100px;
+    width:100px;
+    background: #B57EDC;
+    position: relative;
+    top:20px;
+    left:50px;
+}

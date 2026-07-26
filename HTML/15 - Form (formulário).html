@@ -1,0 +1,84 @@
+
+                                             <!-- FORMS -->
+<!-- - Capturar dados de entrada
+      - Input -> Entrada
+
+      Action -> Define para qual URL será enviado os dados, vazio envia a mesma URL Method:
+      - GET
+      - POST
+-->
+<!-- A Tag é "FORM" de formulário. As Tag's essenciais são "INPUT" com o "TYPE", e um "BUTTON" que será
+necessário para enviar as informações para os servidores.
+     O "BUTTON" precisa do "TYPE" tipo "SUBMIT" que vai enviar todos os dados e enviar para algum lugar
+     O "ACTION" leva para onde vai os dados, para isso é utilizado o JAVASCRIPT mais à frente. 
+Já que o "ACTION" está vazio, ele vai enviar para o próprio html.
+     O "METHOD" é o método de como serão enviado esses dodos. 
+     O "METHOD=GET" envia os dados claramente, tanto é que pode ser visto pela URL.
+     Já o "METHOD=POST" envia os dados sigilosamente, como número do cartão de crédito, CPF, tanto é 
+que não podem ser vistos na URL.   
+
+     O parâmetro "ENCTYPE=MULTIPART/FORM-DATA" é a condição que você está pondo no teu formulário, para 
+ que o usuário possa enviar algum tipo de arquivo como fotografia, PDF, DOC, MP3 ... 
+ No caso criando um campo de preenchimento "INPUT TYPE='FILE' NAME=ARQUIVO".
+ Veja: -->
+
+<!-- 1 - METHO=GET -->      
+
+<form action="" method="get" enctype="multipart/form-data">
+    <h1>Programa Trainee Operacional Vale S.A.</h1>
+    <h2>Digite seus dados</h2>
+    <label>
+        Rua:
+    <input type="text" name="rua" autocomplete="street-address"/>
+    </label>
+
+    <label>
+        Número:
+    <input type="number" name="numero" autocomplete="off"/>
+    </label>
+
+    <label>
+        Email:
+    <input type="email" name="email"/>
+    </label>
+<br>
+    <label>
+        Foto:
+    <input type="file" name="arquivo"/>
+    </label>
+
+    <button type="reset"></button>
+    <button type="submit">Enviar dados</button>
+</form>
+
+<!-- 2 - METHOD=POST -->
+
+<form action="" method="post" enctype="multipart/form-data">
+    <h2>Digite seus dados</h2>
+    <label>
+        Rua:
+    <input type="text" name="rua" autocomplete="street-address"/>
+    </label>
+
+    <label>
+        Número:
+    <input type="number" name="numero" autocomplete="off"/>
+    </label>
+
+    <label>
+        Email:
+    <input type="email" name="email"/>
+    </label>
+<br>
+    <label>
+        Foto:
+    <input type="file" name="arquivo"/>
+    </label>
+
+    <button type="reset"></button>
+    <button type="submit">Enviar dados</button>
+</form>
+
+<!-- É recomendado usar um "reset" para limpar os campos de preenchimento caso for necessário, por isso,
+ utiliza-se um botão para resetar com a Tag "BUTTON" com o parâmetro "TYPE=RESET".
+ 

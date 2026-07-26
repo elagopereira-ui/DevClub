@@ -1,0 +1,127 @@
+
+                                             <!-- INPUT -->
+ 
+ <!-- Nada mais é do que uma área para o usuário preencher informações em um formulário -->
+
+ <input autocomplete="street-address"/> <!-- Assim que clica dentro, geralmete mostra outros endereços já digitados -->
+ <br>
+ <input autocomplete="name"/> 
+ <br> 
+
+ <!-- O Parâmetro "DISABLED" desabilita o espaço para preenchimento.
+      O Parâmetro "VALUE" mostra o que deve estar escrito para preenchimento 
+      O Parâmetro "READONLY" mostra o que está escrito no preenchimento, mas não deixa digitar nada -->
+ <input
+     autocomplete="street-address"
+     disabled   
+     value="Endereço"/>
+ <br>
+
+ <input 
+     autocomplete="street-address"
+     readonly
+     value="Logradouro"/>
+ <br>
+ 
+<!-- Há duas formas essenciais para que o Google, html, e outros mecanismos de busca (SEO)
+ relacione melhor entre o que está escrito e o input utilizando a Tag "LABEL"
+     O Parâmetro "PLACEHOLDER" é um texto demosntrativo no input vazio para preencimento.
+     E assim que algo é digitado dentro do input, o texto anterior desaparece.
+ Veja: -->
+
+ <!-- 1º -->
+ <label>
+     Rua:   
+     <input
+     autocomplete="street-address"
+     placeholder="Digite seu endereço"/>
+ </label>
+<br>
+
+<!-- 2° -->
+<label for="rua">Rua:</label>
+<input id="rua"/> 
+<br>
+<!-- Ou seja, é a mesma coisa, mas ambas são necessárias para todo o mecanismo do html,
+ Google, páginas tec... -->
+
+ <label>
+    Email:
+      <input autocomplete="email"
+            placeholder="Digite seu email"
+            autofocus/>
+ </label>
+<br>
+
+ <!-- Neste último exemplo do Email, há um parâmetro chamado "AUTOFOCUS" que faz com que
+  haja um cursor já piscando dentro de um input para preenchimento.
+  OBS: Aplique apenas um "AUTOFOCUS" por página. -->
+
+ 
+                                   <!-- INPUT 2ª PARTE-->
+
+<input type="color">    <!-- Barra de cor -->
+<br>
+<input type="range">    <!-- Controle deslizante (slider) que permite ao usuário selecionar -->
+<br>
+<input type="range" min="0" max="100" value="60">
+<br>
+
+                                   <!-- INPUT 3ª PARTE-->    
+
+<label>
+    Senha:
+    <input type="password"/>
+</label>
+
+<label>
+    Email:
+    <input type="email" />
+</label>
+
+<label>
+    Possui CNH ?
+    <input type="checkbox" />  <!-- Caixinha de Opção -->
+</label>
+<br>
+<br>
+
+<input type="file" />  <!-- O parâmetro "TYPE=FILE" serve para fazer UpLoad de um arquivo teu -->
+<br>
+<input type="file" multiple/>  <!-- O parâmetro "MULTIPLE" serve para fazer UpLoads dos teus arquivo -->
+<br>
+<input type="file" multiple accept=".jpeg"/>  <!-- O parâmetro "ACCEPT" especifica o tipo de arquivo
+que será permitido fazer o UpLoad. Neste exemplo o arquivo escolhido foi a extensão".JPEG", e na hora
+de abrir a pastar, não mostrará outros tipos de arquivos como os de vídeo, .doc, .PDF ... -->
+<br>
+<input type="file" multiple accept="video/*"/> <!-- Ainda no parâmetro "ACCEPT", quando se põe uma barra
+e um asterísco, que dizer que todos os tipos de variações daquele arquivo, aparecerão (nesse caso, vídeo),
+MAS TAMBÉM SERVE PARA "IMAGE/*"  E  "AUDIO/*  PARA UPLOADS -->
+<br>
+<br>
+<input type="number"/> <!-- Somente números, se tentar digitar letras, não vai... exceto a letra "e"-->
+<br>
+<input type="date"/> <!-- Datas -->
+<br>
+<br>
+
+<input type="radio"/> <!-- Bolinha de seleção -->
+<br>
+
+
+
+<h2>Qual sua rede social favorita?</h2>
+<br>
+
+<label for="facebook">Facebook</label>
+<input 
+       type="radio" id="facebook" name="rede-sociais"/>
+
+<label for="instagram">Instagram</label>
+<input 
+       type="radio" id="instagram" name="rede-sociais"/>
+       
+<label for="youtube">Youtube</label>
+<input 
+       type="radio" id="youtube" name="rede-sociais"/>
+     

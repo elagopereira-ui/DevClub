@@ -1,0 +1,33 @@
+
+                                 /*RESPONSIVIDADE PT1*/
+* {margin: 0;
+   padding: 0;
+   box-sizing: border-box;}
+
+div {
+    height: 700px;
+    width: 700px;
+    background: turquoise;}
+
+/*O parâmetro @media tem várias aplicações, mas utilizando o "MAX-WIDTH"
+ele vai aplicar a outra cor "RED" no valor máximo configurado "600px".*/ 
+    
+@media (max-width: 600px) {
+    div {background: red;
+         height: 200px;
+         width: 200px;}
+}
+
+
+
+/*
+Também pode acontecer ao contrário. Ao ivés de usar o "MAX-WIDTH"
+você pode usar o "MIN_WIDTH" para aplicar a cor no valor mínimo!
+Observe:
+
+@media (min-width: 600px) {
+    div {background: red;}
+}
+    
+*/
+

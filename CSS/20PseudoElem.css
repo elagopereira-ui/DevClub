@@ -1,0 +1,31 @@
+
+                           /*PSEUDO ELEMENTOS*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}                           
+
+input{
+    border: 1px solid red;
+    color: blue;
+}
+
+input::placeholder{
+    color:#FF1396;
+}
+
+h2{color: red;}
+h2::first-letter{color:green;}
+
+
+p{color:blue;}
+p::first-line{color:red;}
+
+
+a{color:blue;}
+a::before{content:"➡️";}
+a::after{content:"🚀";}
+
+
+

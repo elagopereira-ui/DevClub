@@ -1,0 +1,59 @@
+
+                               /*PSEUDO CLASSE PT!*/
+/*
+:active-> Quando o elemento está ativo, ou seja, está sendo pressionado,
+ou seja, enquanto está segurando o mouse;
+:visited-> Seleciona o link que foi visitado;
+:hover-> Quando o mouse passa em cima do elemento;
+:checked-> Usado em RADIO / CHECK-BOX / SELECT;
+:disabled-> Elemento desabilitado /BUTTON / INPUT;
+:enabled-> Elemento está desabilitado;
+:focus-> É aplicada quando o elemneto recebe foco, o que 
+pode ocorrer quando o usuário seleciona o elemento;
+:read-only-> Seleciona INPUT ou TEXTAREA que são apenas leitura;
+:empty-> Elemento que não te "filho".
+*/                 
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+ h1{
+    color:brown;}
+
+ a:active{
+    color:red;}
+
+
+.Google:visited{
+color:red;
+}
+
+p:hover{
+   color: blue;
+}
+
+input:checked{
+   width:100px;
+   height:100px;
+}
+
+input:focus{
+   border:2px solid red;
+   outline: none;   
+}
+
+input:read-only{
+   border: 1px solid blue;
+   outline: none;
+}
+
+.container{
+   width:100px;
+   height:100px;
+   background: red;
+}
+
+.container:empty{
+   background: grey;
+}

@@ -1,0 +1,55 @@
+
+
+                                  /*SELETORES NO CSS/
+
+/* Neste outro exemplo, vamos abservar que aagora são dois botões no html Seletores,
+Porém, aqui no SeletoresCSS, há somente um comando com as mcaracterísticas na tag 
+"BUTTON", que vão se aplicar a todos os botões que existirem no html Seletores,
+na hora de abrir o Open Live Server.
+   Isso pode ocorrer com as outra Tag's como o h1 e h2.  */
+
+   h1 { color:red;
+        background:yellow;}
+
+   h2 { color:grey;
+            font-size: 25px;}
+        
+   button {
+            background-color: aqua;
+            border-color:blue ;}
+
+/* O seletor asterísco no CSS significa TUDO, ou seja, qualquer Tag ele pode aplicar a 
+todos os elementos da página na página.
+  Veja: */
+
+  * {
+    background-color:bisque;
+    }
+
+/* Aqui no SeletoresCSS, depois de você adicionar o parâmetro "ID", e pôr a identificação
+lá no html, aqui você pode evocar/chamar a Tag com esse parâmetro através da hashtag (#) 
+junto com o nome do "ID" que você pôs lá, e aplicar os códigos.
+Veja: */
+    #título {color:aliceblue; 
+             font-size: 55px;
+             background-color:blueviolet;}
+
+    #sub-título {color:brown;
+                 font-size: 25px;
+                 font-weight: bold;}
+
+    #botão {background-color:hotpink ;}        
+    
+    #outro-botão {background-color: blueviolet;}
+
+/* Depois de adicionar o parâmetro "CLASS"com a palavra-chave lá no html, aqui, se o usa
+ o ponto, daí você pode abrir as chaves, e fazer as mudanças com os códigos.
+ Veja: */
+
+    .texto { color:red;
+             font-weight: bold;}
+
+/* "BOLD" é negrito */
+
+    
+

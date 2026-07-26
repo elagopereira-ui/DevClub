@@ -1,0 +1,52 @@
+
+                                /*PSEUDO-CLASSES PT2*/
+/*
+:first-child-> Primeiro elemento "de uma lista/grupo", ou de cada lista/grupo "UL" / Ex: primeira li de ul / primeiro SPAN de uma DIV;
+:first-of-type-> Primeiro elemento de seu tipo entre os filhos de seu elemento pai;
+:last-child-> Último elemento da lista ou grupo;
+:last-of-type-> Último elemento de seu tipo entre os filhos de seu elemento pai;
+:not()-> Estiliza os elementos, exceto o que está dentro do ( );
+:nth-child()-> Seleciona o elemento baseado na sua posição. Ex: :nth-child(3);
+:nth-last-chil-> Seleciona o elemento baseado na sua posição, contando de trás para frente.
+*/
+
+*{  margin:0;
+    padding:0;
+    box-sizing: border-box;}
+
+h1{
+    color:maroon;
+}    
+
+li:first-child{
+    color: red;}
+
+li:last-child{
+    color: green;}
+
+span:first-of-type{
+    color: red;}
+
+p:first-of-type{
+    color: blue;}
+
+p:last-of-type{
+    color:purple;}
+
+/*IMPORTANTE!!! Para o NOT funcionar, nesse caso que tem 
+uma "CLASS lá no html, e um ponto com a palavra aqui no CSS
+É IMPORTANTÌSSIMO DAR UM ESPAÇO ANTES DOS DOIS PONTOS( : ),
+Senão, não vai funcionar*/
+
+.pianistas-e-maestros :not(a){
+    color: greenyellow;} 
+    
+.cientistas :not(.malvado){
+    color: blue;}
+
+
+button:nth-child(3){
+    color: red;}
+
+h2:nth-last-child(2) {
+    color: red;}

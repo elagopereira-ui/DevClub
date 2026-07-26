@@ -1,0 +1,75 @@
+
+                                       /*DISPLAY*/
+/*
+- BLOCK
+- INLINE
+- INLINE-BLOCK
+
+- GRID;
+- FLEX.
+                 _______________
+
+- BLOCK:
+
+Vem como padrão: div, section, p, h1, h2, h3... ul, article...
+-Ocupa 100% da largura do elemeto pai;
+-Sempre ocupa toda a linha;
+-Altura definida de acordo com o conteúdo;
+-Podemos definir HEIGHT e WIDTH;
+-Podemos definir valores de MARGIN.
+
+- INLINE:
+
+Vem como padrão: a, span, b, i...
+-Elementos em linha;
+-Não permite alterar HEIGHT e WIDTH;
+-Não podemso definir valores de MARGIN;
+-Ganha comportamento de uma palavra.
+
+- INLINE-BLOCK:
+
+-Elementos em uma linha, porém com característica do Display Block;
+-Altura e largura podem ser alteradas;
+ Ou seja, acarca as duas características do Block e Inline.
+
+*/
+
+.box{
+    background:#FF1395;
+    height: 50px;
+    width: 50px;
+    margin: 5px;
+}
+
+.box-4{
+    background: #8F00FF;
+    display:inline;
+}
+
+.box-5{
+    background: #FFFF00;
+    display:inline;
+}
+
+.box-6{
+    color:beige;
+    background: #0003FF;
+    display:inline;
+}
+
+.box-7{
+    background: #00FF00;
+    display: inline-block
+}
+
+.box-8{
+    background: #FF7F00;
+    display: inline-block
+}
+
+.box-9{
+    color:beige;
+    background: #FF0000;
+    display: inline-block
+}
+

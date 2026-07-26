@@ -1,0 +1,41 @@
+
+                                    /*BOX_SIZING*/
+
+.box {
+    width: 100px;
+    height: 100px;
+    background: #FF1493;
+    } 
+
+.box-2 {
+    width: 100px;
+    height: 100px;
+    padding: 20px;
+    background: #FF1493;
+    } 
+    
+.box-3 {
+    width: 100px;
+    height: 100px;
+    padding: 20px;
+    background: #FF1493;
+    border: 10px dashed #0000FF;
+    }         
+
+.box-4 {
+    width: 100px;
+    height: 100px;
+    padding: 20px;
+    background: #FF1493;
+    border: 10px solid #0000FF;
+    }       
+
+.box-5 {
+    box-sizing: border-box;
+    width: 100px;
+    height: 100px;
+    padding: 20px;
+    background: #FF1493;
+    border: 10px solid #0000FF;
+    }         
+

@@ -1,0 +1,88 @@
+
+                            /*PADDING & MARGIN*/
+
+/*O "PADDING* é o espaçamento interno, como se fosse uma espansão
+ O "MARGIN" é uma margem como se fosse uma borda muito espessa, 
+ ou seja, um espaçamento externo*/
+
+.box {
+    width: 50px;
+    height: 50px;
+    background: #FF1493;
+    
+   }
+
+.box-2 {
+    width: 50px;
+    height: 50px;
+    background: #9932CC;
+    margin: 20px;  
+   }
+
+.box-3 {
+    color:antiquewhite;
+    width: 50px;
+    height: 50px;
+    background: #0000FF;
+    margin: 50px;  
+   }
+
+.box-4 {
+    color:antiquewhite;
+    width: 50px;
+    height: 50px;
+    background: #0080FF;
+    margin: 50px; 
+    padding: 30px; 
+   }
+
+.box-5 {
+    color:antiquewhite;
+    width: 50px;
+    height: 50px;
+    background: #FF80FF;
+    margin-top: 20px; 
+    margin-bottom: 30px;
+    margin-right: 10px;
+    margin-left: 5px; 
+   }
+
+.box-6 {
+    color:antiquewhite;
+    width: 50px;
+    height: 50px;
+    background: #FF80FF;
+    padding-top: 20px; 
+    padding-bottom: 30px;
+    padding-right: 10px;
+    padding-left: 5px;
+   } 
+   
+.box-7 {
+    width: 50px;
+    height: 50px;
+    background: #00FF00;
+    margin: 10px 50px 30px 5px; 
+   }
+
+.box-8 {
+    width: 50px;
+    height: 50px;
+    background: #FFFF00;
+    padding: 10px 50px 30px 5px; 
+   }
+
+.box-9 {
+    width: 50px;
+    height: 50px;
+    background: #808000;
+    padding: 10px 50px 30px; 
+   }
+
+.box-10 {
+    width: 50px;
+    height: 50px;
+    background: #FF6A00;
+    padding: 10px 50px; 
+   }   
+   

@@ -1,0 +1,51 @@
+
+                                     <!-- IMAGENS NO HTML -->
+
+    <!-- 1- Quando for selecionar imagem da internet, clique na opção "Copiar endereço da imagem",
+     caso a imagem ficar muito grande ou pequena, utilize o "WIDTH=".
+     Veja: --> 
+
+<img src="https://cdn.gazetaculturismo.com.br/wp-content/uploads/2025/09/montanha-russa-stardust-racers-no-epic-universe-em-orlando-fl.webp
+" width="300"/>
+
+    <!-- 2- Você pode inserir imagem do seu computador também. É muito simples!
+     Veja: -->
+
+<img src="./Como colar imagem da internet.jpeg" width="300"/>  
+
+    <!-- 3- O parâmetro "alt" (texto altenativo) serve para identificar o que havia no lugar da foto
+    caso houver um erro no carregamento da mesma,e deve ser colocada no final da Tag, da foto selecionada.
+    A princípio, a foto aparece.
+    Veja: -->
+
+<img src="./Violonista preto e branco.jpg" width="200" alt="Foto-do-Violonista"/>
+
+    <!-- 4- Dentro da Tag "FIGURE" facilita a estilização da imagem no momento da utlização do CSS
+     em diante, e o Google vai associar a imagem junto com a legenda (FIGCAPTION), otimizando até
+     nas buscas do Google.
+     Portanto, neste caso, É O MAIS RECOMENDADO A SE FAZER!!!
+     Veja: -->
+
+<figure>
+    <img src="./paraíso coqueiro.jpg" width="300" alt="Praia-Paradisíaca"/>
+    <figcaption>Praia da Polínésia Francesa atrai milhares de turistas o ano inteiro.</figcaption>
+</figure>
+
+    <!-- 5- Além do parâmtro "WIDTH" (largura), também utilizamos um outro chamado "HEIGHT"(altura).
+     Se você utilizar apenas um desses parâmetros, você pode modificar o tamanho da imagem. 
+     Não há necessidade de usar os dois na mesma imagem, 
+     A NÃO SER QUE VOCÊ QUEIRA DISTRORCÊ-LA (ESTICAR TANTO DE LADO, QUANTO PARA CIMA)
+     Veja: -->
+
+<img src="./foquete à noite.jpg" height="200"/>
+<p>Com heigh=200</p>
+<br>
+<br>
+<img src="./foquete à noite.jpg" width="200"/>
+<p>Com width=200 (que ficou menor)</p>
+<br>
+<br>
+<img src="./foquete à noite.jpg" height="200" width="200"/>
+<p>Agora com os dois valores iguais, com height=200 e widht=200 também.</p>
+<p>Resultado: imagem quadrada, porém distorcida.</p>
+

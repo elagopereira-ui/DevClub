@@ -1,0 +1,28 @@
+
+                                  /*CSS NO HTML - COMO LINKAR O CSS COM O HTML*/
+
+/* Aqui no CSS, os Comentários e observações você utiliza barra e asterísco para abrir,
+e asterísco e barra para fechar
+No início assusta porque os comandos abaixo perdem as cores, mas assim que fechar com asterísco e barra,
+as cores voltam*/
+  
+/* Aqui no CSS você pode fazer alterações nos códigos sem problema nenhum*/
+
+   h1 { color:red;
+        background:yellow;}
+
+   h2 { color:grey;
+            font-size: 25px;}
+        
+   button {
+            background-color: aqua;
+            border-color:blue ;}
+
+/* No CSS fique atento para estar dentro das CHAVES, também conhecidos como "BIGODINHOS" {}
+     O ponto e virgula ( ; ) É OBRIGATÓRIO.
+
+     Uma outra opção para ver os comandos de um site, é no mesmo site você clicar com o botão direito 
+     do mouse e clicar na última opção chamada "INSPECT" ou "INSPECIONAR", que abrirá uma janela na 
+     lateral direita, mostrandom toda a estrutura da programação desenvolvida.
+     Com isso você pode fazer alterações por lá no site também.*/
+

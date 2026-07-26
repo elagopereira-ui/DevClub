@@ -1,0 +1,99 @@
+
+                            <!--PSEUDO-CLASSES PT2-->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./22PseudoClasspt2.css" rel="stylesheet">
+    <title>Pseudo-ClassesPT2</title>
+</head>
+<body>
+    <h1>Pseudo-Classes Parte 2</h1>
+    <h2>Lembrando que no Pseudo-Classe a gente usa ( : ) dois pontos uma vez no CSS</h2>
+<br>
+    1) :first-child-> Estiliza o primeiro elemento "de uma lista/grupo", ou de cada lista/grupo "UL" / Ex: primeira li de ul / primeiro SPAN de uma DIV.
+    E o :last-child-> Estiliza o último elemento da lista ou grupo. Observe lá no CSS.;
+    <ul>
+        <li>Primeiro</li>
+        <li>Segundo</li>
+        <li>Terceiro</li>
+        <li>Quarto</li>
+        <li>Quinto</li>
+        <li>Sexto</li>
+        <li>Sétimo</li>
+    </ul>
+<br>
+    2) :first-of-type-> Primeiro elemento de seu tipo de parâmetros. Nesse caso lá no CSS, foi estilizado o primeiro "SPAN" e não o segundo, pois as paravras
+    RAMONES e HEY são "SPAN", porém somente RAMONES está vermenha " .span:first-of-type{color: red;} "<br>
+    Tanto a palavras HO, LET'S GO!!! em diante são parágrafos, mas apenas o HO foi estilizado azul lá no CSS "p:first-of-type{color: blue;};"<br>
+    Já o :last-of-type-> Estiliza o último elemento, lá no CSS foi estilizado o parágrafo apenas o ROSES será de cor diferente. "p:last-of-type{color:purple;}".
+    <div><br>
+        <span>Ramones</span><br>
+        <span>Hey</span>
+        <p>Ho</p>
+        <p>Let's GO!!!</p>
+        <p>Guns</p>
+        <p>'n'</p>
+        <p>Roses</p>
+        <a>Clique aqui</a>
+    </div>
+<br>
+    3) :not( )-> Estiliza os elementos, exceto os que estiverem dentro dos parênteses ( ). Neste exemplo, eu queria que ficasse verde todos menos o "A" que é o link 
+ CLIQUE AQUI TAMBÉM, dentro dos pararênteses do "NOT(a)" que coloquei a letra "a":
+<br>    
+    <div class="pianistas-e-maestros">
+        <span>Bach</span><br>
+        <span>Chopin</span><br>
+        <span>Mozart</span>
+        <p>Beethoven</p>
+        <p>Vivaldi</p>
+        <p>tchaikovsky</p>
+        <a>Clique aqui também</a>
+    </div>
+<br>
+    IMPORTANTE!!! Para o NOT funcionar, nesse caso que tem 
+uma "CLASS lá no html, e um ponto com a palavra aqui no CSS
+É IMPORTANTÌSSIMO DAR UM ESPAÇO ANTES DOS DOIS PONTOS( : ), lá no CSS
+Senão, não vai funcionar! Exemplo:<br>" .cientistas :not(.malvado){
+    color: blue;} "
+<br>
+<br>
+    Aqui no caso foi colocado uma "CLASS" no html em THOMAS EDISON, Mas lá no CSS nesse caso não é o "p" dentro dos parênteses do NOT, e sim ".malvado":
+    <div class="cientistas">
+        <span>Albert Einstein</span><br>
+        <span>Nikola Tesla</span><br>
+        <span>Alfred Nobel</span>
+        <p>Sigmund Freud</p>
+        <p>Stephen Halking</p>
+        <p class="malvado">Thomas Edison (malvado)</p>
+        <a>Clique aqui outra vez</a>
+    </div>
+<br>
+    4) :nth-child()-> Seleciona o elemento baseado na sua posição ordinária, ou seja, colocar entre parênteses
+o número da posição que você que ser estilizado. Ex: :nth-child(3).<br>
+    <div>
+        <button>Abacate</button>
+        <button>Banana</button>
+        <button>Côco</button>
+        <button>Damasco</button>
+        <button>Embaúba</button>
+        <button>Figo</button>
+        <button>Goiaba</button>
+    </div>
+<br>
+    5) :nth-last-child-> Seleciona o elemento baseado na sua posição, contando de trás para frente, ou debaixo para cima.
+<br> Neste exemplo foi estilizado lá no CSS "h2:nth-last-child(2) {color: red;}"<br>
+Entre parênteses está o número (2), neste caso como penúltimo, ou seja, debaixo para cima.
+    <div>
+        <h2>Audi</h2>
+        <h2>BMW</h2>
+        <h2>Chevrolet</h2>
+        <h2>Dodge</h2>
+        <h2>Eagle</h2>
+        <h2>Ferrari</h2>
+        <h2>GMC</h2>
+    </div>
+<br>
+</body>
+</html>

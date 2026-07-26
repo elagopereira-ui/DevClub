@@ -1,0 +1,89 @@
+
+                                   /*TEXTOS*/
+
+/*Quanto as fontes aqui no CSS, é possível você importar do Google Fonts:
+Browse Fons, onde há centenas fontes à sua preferência.
+Você baixa a fonte de tua escolha (no caso uma pasta chamada Roboto_Condesed.zip),
+e seria bom colar dentro de uma pasta CSS. Depois, abrir um link no "HEAD" 
+do HTML, e qui no CSS, abrir um parâmetro chamado"font-family: 'Roboto', em alguma 
+Tag de sua escolha, logo abaixo nos exemplos.
+Veja:
+*/
+                                   
+h1{
+    color: red;
+    font-size: 64px;
+    font-weight: bolder;
+    font-family: 'Roboto',sans-serif;
+}                                   
+
+h2{
+    color: #8d3b4f;
+    font-size: 30px;
+    font-weight: lighter;
+    font-family: 'Roboto', sans-serif;
+    font-style: italic;
+}
+
+p2{
+    font-weight: 900;
+}
+
+p3{
+
+}
+
+p4{
+    font-style: italic;
+}
+
+p5{
+    line-height: 30px;
+}
+
+p6{
+    letter-spacing: 5px;
+}
+
+p7{
+    word-spacing: 20px;
+}
+
+p8{
+    text-align: right;
+}
+
+p9{
+    text-transform: uppercase;
+}
+
+p10{
+    text-transform: lowercase;
+}
+
+p11{
+    text-transform: capitalize;
+}
+
+p12{
+    text-decoration: underline;
+}
+
+p13{
+    text-decoration: overline;
+}
+
+p14{
+    text-shadow:;
+}
+
+p15{
+    font-size: 64px;
+    text-shadow: 10px 10px 5px #FF0000;
+}
+
+p17{
+    color:#FF0000;
+    font-size: 64px;
+    text-shadow: 10px 10px 2px #000000;
+}

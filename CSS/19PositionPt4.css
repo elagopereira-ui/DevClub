@@ -1,0 +1,44 @@
+
+                                    /*POSITION PT4*/
+                        
+/*  Position ABSOLUTE: Posição absoluta(fixa) a algum elemento ou página.
+Observação: Se caso (A DIV-GRANDE) for Position-Static(padrão)  objeto 
+(DIV-PEQUENO)vai se posicionar referente à página.
+Mas caso não for, Vai se posicionar referente a DIV-GRANDE.
+*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    height:200vh;
+    width:200vw;
+}
+
+.div-grande{
+    height:350px;
+    width:350px;
+    background: #568203;   
+    opacity: 0.75;
+
+    margin-top: 100px;
+
+}
+    
+.div-pequena{
+    height:150px;
+    width:150px;
+    background: #FFFF00;
+    position: absolute;
+    top:20px;
+    left:20px;
+}
+
+/*No exemplo,da página html, a impressão é que a DIV-PEQUENO, subiu a
+DIV-GRANDE, mas não, a DIV-PEQUENO desceu 20px referente à página.*/
+
+.div-zepequeno{
+    height:100px;
+    width:100px;
+    background: #00FF00;
+}

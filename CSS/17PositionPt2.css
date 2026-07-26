@@ -1,0 +1,45 @@
+
+                    /*POSITION PT2*/
+ /*Position STICKY: Age como adesivo em ponto determinado, mas para isso 
+ é importante determinar os pontos de referência (top, left, right e bottom)
+ para 'fixar' na tela da página.
+ Exemplos claros é quando você abre um vídeo do Youtube no Celular, e ao 
+ rolar para visualizar os vídeos logo abaixo, o vídeo continua rodando no canto superior
+ da tela, sem sumir.
+ Obeserve aqui no CSS, e no exemplo da página do html;
+
+  Position RELATIVE: Posição relativa a posição inicial dele;
+
+  Position ABSOLUTE: Posição absoluta(fixa) a algum elemento ou página.
+*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    height:200vh;
+    width:200vw;
+}
+
+.div-grande{
+    height:350px;
+    width:350px;
+    background: darkred;
+
+    margin:200px;
+    position: sticky;
+    top: 20px;
+    left: 20px;
+}
+    
+.div-pequena{
+    height:150px;
+    width:150px;
+    background: orangered;}
+
+.div-zepequeno{
+    height:100px;
+    width:100px;
+    background: orange;}
+                   
+

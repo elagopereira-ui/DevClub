@@ -1,0 +1,61 @@
+
+/* PORCENTAGEM*/
+
+.Conjuntos {
+    background-color:bisque;
+    font-size: 16px;
+}
+
+.Bolo {
+    width:100px;
+    height:100px;
+    background:blue;}
+
+.Pedaço-do-Bolo {
+    width:50%;
+    height:50%;
+    background:yellow;}
+ 
+/* VIEW WIDTH & VIEW HEIGHT - Se adaptam às telas de celulares, nootebook, tablets...
+diferentemente dos da porcentagem acima, no exemplo do Cesto*/
+
+
+
+
+
+.Caderneta {
+    width: 50vw;
+    height: 50vh;
+    background:green;}
+
+.Caneta {
+    width:50%;
+    height:50%;
+    background: red;}
+
+/*EM & REM - */
+
+
+
+.Estado {
+    width: 50vw;
+    height: 50vh%;
+    background: purple;
+    color:white;
+    font-size 32px;
+}
+
+.Cidade {
+    width:50%;
+    height:50%;
+    background: palevioletred;
+    color: #FFFFFF;
+    font-size: 1.5em;
+}
+
+
+
+
+    
+
+

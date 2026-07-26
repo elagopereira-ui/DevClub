@@ -1,0 +1,35 @@
+
+                                   /*POSITION PT1*/
+/*Position STATIC(padrão): Não aceita ordens Top, Right, Botton e Left.    
+  O padrão é o objeto estar no canto esuqerdo e na parte de cima
+  da tela;
+
+  Position FIXED:Fixa o elemento na tela. Nesse primeiro exemplo,
+  o terceiro objeto "Zé Pequeno", se esconde por trás da Div-Grande,
+  quando é aplicado o "POSITION: FIXED".
+  Nessa propriedade você pode mover o objeto em qualquer direção.*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    height:200vh;
+    width:200vw;
+}
+
+.div-grande{
+    height:350px;
+    width:350px;
+    background: black;}
+    /*(Position: Fixed)*/
+
+.div-pequena{
+    height:150px;
+    width:150px;
+    background: grey;}
+
+.div-zepequeno{
+    height:100px;
+    width:100px;
+    background: #654321;
+    color: white;}

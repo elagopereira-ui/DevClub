@@ -1,0 +1,60 @@
+
+                           <!--PSEUDO CLASSES PT1-->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./21PseudoClasspt1.css" rel="stylesheet">
+    <title>PseudoClassPT1</title>
+</head>
+<body>
+    <h1>PSEUDO-CLASSES PARTE 1</h1>
+    <h2>No Pseudo-Classe a gente usa ( : ) dois pontos uma vez no CSS</h2>
+    1):active-> Quando o elemento está ativo, ou seja, enquanto está pressionando o mouse. Estilize lá no CSS "a:active{color: red;}"
+    irá ficar vermelho ao pressionar este link abaixo:
+<br>
+<br>
+    <a>Meu Link Active</a> 
+<br>
+<br>
+    2):visited-> Seleciona o link que foi visitado, ou seja, lembra quando você visita um site no Google, e ao sair para ver outro site,
+    ele já está com uma cor diferente. Estilize lá no CSS "a:visited{color: red;}" Observe o link do Google abaixo:
+<br>
+<br>
+    <a class="Google" href="https://www.google.com/search?q=">Clique aqui que vai direto pro Google</a>    
+<br>
+<br>
+    3):hover-> Quando o mouse passa em cima do elemento; 
+    <p>Se passar o cursor do mouse aqui nesse texto, muda de cor, pois lá no CSS foi estilizado assim: "p:hover{color: blue;"} </p>   
+<br>
+<br>
+    4):checked-> Usado em RADIO / CHECK-BOX / SELECT(barrra de menu). Aqui neste exemplo, foi utilizado um CHECKED "input:checked{width:100px;height:100px;} fazendo com que o quadradinho fique grande e azul:
+<br>
+    <input type="checkbox">
+<br>
+<br>
+    5):disabled-> Desabilita o elemento seja: /BUTTON / INPUT. A cor fica desanimada como no caso desse "RADIO", que não autoriza o clique;
+<br>
+    <input type="radio" disabled>
+<br>
+<br>
+    6):focus-> É aplicada quando o elemento recebe foco, o que 
+pode ocorrer quando o usuário seleciona o elemento;
+<br>
+    <input type="button">
+<br>
+<br>
+    7):read-only-> Seleciona INPUT ou TEXTAREA que são apenas leitura dentro do espaço;
+<br>
+    <input value="Esse é meu input" readonly>
+<br>
+<br>
+    8):empty-> É uma Pseudo-Classe aplicada quando o elemento estiver vazio. Lá no CSS foi estilizado ".container{width:100px;
+height:100px;background: red;}" e logo abaixo, foi adicionado ".container:empty{background: grey;}", para que quando apagar 
+o que estiver escrito no HTML "Essa é minha Div", ficar da cor CINZA. Observe:
+<br>
+    <div class="container">Essa é minha Div</div>
+        
+</body>
+</html>
