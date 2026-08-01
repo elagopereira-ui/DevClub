@@ -1,0 +1,76 @@
+
+                                  /*DESAFIO (Prática)*/
+*{
+    font-family:'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    margin: 47px 0 144px 76px;
+        
+}
+
+.link-header{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 19px;
+    color: #17233D;
+    cursor: pointer;
+    margin-right: 30px;
+}
+
+.button-header{
+    background: #6FBF44;
+    border-radius: 6px;
+    width: 67px;
+    height: 24px;
+    border: 2px solid #4CB538;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 19px;
+    color: #FFFFFF;
+
+}
+
+.logo-image{
+    width: 400px;
+    height: 330px;
+    margin: 80px;
+    display: inline-block;
+}
+
+section{
+    display: inline-block;
+    
+}
+
+h1{
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 50px;
+    color: #161A49;
+    margin: 55px 0px 25px 0px;
+
+}
+
+p{
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 45px;
+    color: #4B505A;
+    width: 700px;
+    margin: 25px 0 45px 0;
+    
+}
+
+.button-main{
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 45px;
+    color: #6FBF44;
+    border: none;
+    cursor: pointer;   
+    margin: 10px 0 850px 0; 
+}
